@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <style>
+    body {
+      background: linear-gradient(120deg, #935b5b 100%, #b38d8d 100%);
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      width: 360px;
+      margin: 80px auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.16);
+      padding: 40px 40px 32px 32px;
+      text-align: center;
+    }
+    .container h2 {
+      margin-bottom: 24px;
+      color: #fda085;
+      font-weight: 600;
+    }
+    .container label {
+      float: left;
+      margin-bottom: 8px;
+      color: #333;
+      font-size: 15px;
+    }
+    .container input {
+      width: 95%;
+      padding: 10px 12px;
+      margin-bottom: 18px;
+      border: 1px solid #fda085;
+      border-radius: 6px;
+      font-size: 16px;
+      transition: border-color 0.2s;
+    }
+    .container input:focus {
+      border-color: #f6d365;
+      outline: none;
+    }
+    .container button {
+      width: 100%;
+      background: linear-gradient(90deg, #000000 0%, #434343 100%);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      padding: 12px;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .container button:hover {
+      background: linear-gradient(90deg, #f6d365 0%, #fda085 100%);
+    }
+    .container .link {
+      display: block;
+      margin-top: 18px;
+      color: #fda085;
+      text-decoration: none;
+      font-size: 15px;
+      transition: color 0.2s;
+    }
+    .container .link:hover {
+      color: #f6d365;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Login</h2>
+    <form>
+      <label for="login-email">Email</label>
+      <input type="email" id="login-email" name="login-email" required>
+      
+      <label for="login-password">Password</label>
+      <input type="password" id="login-password" name="login-password" required>
+      
+      <button type="submit">Login</button>
+      <a class="link" href="register .html">Don't have an account? Register</a>
+    </form>
+  </div>
+</body>
+</html>
